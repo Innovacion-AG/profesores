@@ -328,5 +328,17 @@
     "did_agent_id": "v2_agt_M4gc8Dkd",
     "did_client_key": "ck_ueSarraTYyDQo-5Od_-iH",
     "elevenlabs_agent_id": "agent_1101m8ffxr2vfrx8qa5v5tz822we"
+  },
+  "analisis_diagnostico_financiero_luca": {
+    "nombre": "Luca Pacioli - Analisis y diagnostico financiero",
+    "did_agent_id": "v2_agt_PnDEZmhi",
+    "did_client_key": "ck_yn5TrtD34oSgU57Dr5XpQ",
+    "elevenlabs_agent_id": "agent_6901m8txnps3ekft3w6n2mjy7dx4"
+  },
+  "administracion_de_equipos_taylor": {
+    "nombre": "Frederick Taylor - Metodologias de administracion de equipos",
+    "did_agent_id": "v2_agt_Q0vgtsVq",
+    "did_client_key": "ck_tYXGsc-UDJG-Du-Q85EOK",
+    "elevenlabs_agent_id": "agent_0801m8ty090be8j83hkny1e4m8zx"
   }
 }
