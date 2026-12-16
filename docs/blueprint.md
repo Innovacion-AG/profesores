@@ -145,7 +145,7 @@ sequenceDiagram
 | Servicio | Uso | Cuenta titular | Plan | Ubicación de la credencial |
 | --- | --- | --- | --- | --- |
 | D-ID | Agentes de video (embed v2). Las client keys solo funcionan desde los dominios permitidos: `innovacion-ag.github.io` y `erikv-ag.github.io`. | Cuenta «Proyectos Innovación». PENDIENTE: ¿quién es el titular? | PENDIENTE: ¿qué plan? Los créditos se renuevan el día 18 de cada mes. | Gestor de contraseñas del área, grupo profesores |
-| ElevenLabs | Agente de voz de respaldo (widget `@elevenlabs/convai-widget-embed`). Cuántos agentes lo tienen se ve en [tablero.html](https://innovacion-ag.github.io/profesores/tablero.html) (contador y filtro «con respaldo ElevenLabs»). | Cuenta del área. PENDIENTE: ¿quién es el titular? | PENDIENTE: ¿qué plan y cuándo se renueva? | Gestor de contraseñas del área, grupo profesores |
+| ElevenLabs | Agente de voz de respaldo (widget `@elevenlabs/convai-widget-embed@0.29.0`, fijada el 2026-12-09). Cuántos agentes lo tienen se ve en [tablero.html](https://innovacion-ag.github.io/profesores/tablero.html) (contador y filtro «con respaldo ElevenLabs»). | Cuenta del área. PENDIENTE: ¿quién es el titular? | PENDIENTE: ¿qué plan y cuándo se renueva? | Gestor de contraseñas del área, grupo profesores |
 | HeyGen | Videos de presentación de cada agente. No aparece en el código. | PENDIENTE: ¿cuenta del área titular? | PENDIENTE: ¿qué plan? | Gestor de contraseñas del área, grupo profesores |
 | GitHub Pages y Actions | Construcción y publicación del sitio. | Organización Innovacion-AG | PENDIENTE: ¿plan de la organización? | Sin credenciales propias; Actions usa el token del flujo. |
 | unpkg.com | Entrega el script del widget de ElevenLabs. | Servicio público | Gratuito | No aplica |

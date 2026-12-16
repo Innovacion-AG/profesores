@@ -118,7 +118,7 @@
     const URL_DID = 'https://agent.d-id.com/v2/index.js';
     // Script oficial que entrega el dashboard de ElevenLabs. El build
     // antiguo (elevenlabs.io/convai-widget/index.js) es legado.
-    const URL_ELEVENLABS = 'https://unpkg.com/@elevenlabs/convai-widget-embed';
+    const URL_ELEVENLABS = 'https://unpkg.com/@elevenlabs/convai-widget-embed@0.29.0';
 
     const LOG = '[agente]';
 
