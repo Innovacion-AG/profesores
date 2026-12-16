@@ -340,5 +340,11 @@
     "did_agent_id": "v2_agt_Q0vgtsVq",
     "did_client_key": "ck_tYXGsc-UDJG-Du-Q85EOK",
     "elevenlabs_agent_id": "agent_0801m8ty090be8j83hkny1e4m8zx"
+  },
+  "ciencias_naturales_rachel": {
+    "nombre": "Rachel Carson - Ciencias Naturales, Experimentales y Tecnología I",
+    "did_agent_id": "v2_agt_ewgSqBie",
+    "did_client_key": "ck_PQAsHtu5vD8XIyRPGchXC",
+    "elevenlabs_agent_id": "agent_6901ma07138wfczrvbxmjezepbpb"
   }
 }
